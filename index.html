@@ -1,662 +1,1140 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chandu V | ECE Engineer • IT & Software</title>
 
-<title>V Chandu | ECE Engineer Portfolio</title>
+  <meta name="description"
+        content="Chandu V - ECE Engineer transitioning into IT and Software Development. Full Stack Development, Python, ServiceNow, IoT and Embedded Systems.">
 
-<link rel="stylesheet" href="style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
+  <link rel="stylesheet" href="style.css">
 </head>
-
 
 <body>
 
+<!-- ================= LOADER ================= -->
 
-<!-- Background Animation -->
-
-<div class="bg-animation">
-<div></div>
-<div></div>
-<div></div>
+<div id="loader">
+  <div class="loader-ring"></div>
+  <p>Loading portfolio...</p>
 </div>
 
 
+<!-- ================= NAVBAR ================= -->
 
+<header class="navbar">
 
-<!-- Menu Button -->
+  <a href="#home" class="brand">
+    <span>CV</span>
+    <strong>Chandu V</strong>
+  </a>
 
-<div class="menu-btn" onclick="openMenu()">
-<i class="fa-solid fa-bars"></i>
-</div>
+  <button class="menu-btn" id="menuBtn">☰</button>
 
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
+</header>
 
 
+<!-- ================= HERO ================= -->
 
-<!-- Side Navigation -->
+<section id="home" class="hero">
 
-<nav class="side-menu" id="sideMenu">
+  <div class="hero-grid">
 
+    <div class="hero-content reveal">
 
-<div class="close-btn" onclick="closeMenu()">
-<i class="fa-solid fa-xmark"></i>
-</div>
+      <div class="availability">
+        <span></span>
+        Open to Internship Opportunities
+      </div>
 
+      <p class="eyebrow">HELLO, I'M</p>
 
-<h2>
-Chandu<span>⚡</span>
-</h2>
+      <h1>
+        Chandu <span>V</span>
+      </h1>
 
+      <h2>
+        ECE Engineer
+        <strong>building a career in IT & Software.</strong>
+      </h2>
 
-<a onclick="showSlide('home')">
-Home
-</a>
+      <p class="hero-text">
+        B.Tech Electronics & Communication Engineering student with
+        practical experience in software development, electronics,
+        IoT and embedded projects. Currently expanding my skills in
+        Python, ServiceNow and modern IT technologies.
+      </p>
 
+      <div class="hero-buttons">
 
-<a onclick="showSlide('about')">
-About
-</a>
+        <a href="#projects" class="btn primary">
+          Explore My Work
+          <span>↗</span>
+        </a>
 
+        <a href="Chandu_V_Resume.pdf"
+           target="_blank"
+           class="btn secondary">
+          View Resume
+        </a>
 
-<a onclick="showSlide('education')">
-Education
-</a>
+        <a href="Chandu_V_Resume.pdf"
+           download="Chandu_V_Resume.pdf"
+           class="btn resume-btn">
+          Download Resume
+          <span>↓</span>
+        </a>
 
+      </div>
 
-<a onclick="showSlide('skills')">
-Skills
-</a>
+      <div class="social-links">
 
+        <a href="https://github.com/Chandu122333"
+           target="_blank">
+          GitHub ↗
+        </a>
 
-<a onclick="showSlide('projects')">
-Projects
-</a>
+        <!-- Replace with your exact LinkedIn URL -->
+        <a href="YOUR_LINKEDIN_URL"
+           target="_blank">
+          LinkedIn ↗
+        </a>
 
+        <!-- Replace with your email -->
+        <a href="mailto:YOUR_EMAIL@gmail.com">
+          Email ↗
+        </a>
 
-<a onclick="showSlide('experience')">
-Experience
-</a>
+      </div>
 
+    </div>
 
-<a onclick="showSlide('certificates')">
-Certificates
-</a>
 
+    <!-- TECH CARD -->
 
-<a onclick="showSlide('contact')">
-Contact
-</a>
+    <div class="developer-card reveal">
 
+      <div class="window-bar">
 
-</nav>
+        <div class="window-dots">
+          <i></i>
+          <i></i>
+          <i></i>
+        </div>
 
+        <span>developer.js</span>
 
+        <span>•••</span>
 
+      </div>
 
+      <div class="code">
 
+        <p>
+          <b class="purple">const</b>
+          developer =
+          <b class="blue">{</b>
+        </p>
 
-<!-- HOME -->
+        <p class="indent">
+          name:
+          <b class="green">'Chandu V'</b>,
+        </p>
 
+        <p class="indent">
+          background:
+          <b class="green">'ECE'</b>,
+        </p>
 
-<section class="slide active" id="home">
+        <p class="indent">
+          focus:
+          <b class="green">'IT & Software'</b>,
+        </p>
 
+        <p class="indent">
+          skills:
+          <b class="green">'Web + Python + ITSM'</b>,
+        </p>
 
-<div class="hero">
+        <p class="indent">
+          mindset:
+          <b class="green">'Keep Learning'</b>
+        </p>
 
+        <p>
+          <b class="blue">}</b>;
+        </p>
 
-<div class="hero-text">
+        <br>
 
+        <p>
+          <b class="purple">function</b>
+          <span class="yellow">grow</span>() {
+        </p>
 
-<p class="hello">
-Hello, I'm 👋
-</p>
+        <p class="indent">
+          learn();
+        </p>
 
+        <p class="indent">
+          build();
+        </p>
 
-<h1>
-V Chandu
-</h1>
+        <p class="indent">
+          improve();
+        </p>
 
+        <p class="indent">
+          solve();
+        </p>
 
-<h2 id="typing"></h2>
+        <p>
+          }
+        </p>
 
+      </div>
 
+    </div>
 
-<p>
+  </div>
 
-B.Tech Electronics & Communication Engineering Student.
 
-<br>
+  <!-- STATS -->
 
-Aspiring Software Developer | AI Enthusiast | IoT Explorer
+  <div class="stats reveal">
 
-</p>
+    <div>
+      <strong>ECE</strong>
+      <span>B.Tech</span>
+    </div>
 
+    <div>
+      <strong>Full Stack</strong>
+      <span>Internship</span>
+    </div>
 
+    <div>
+      <strong>IoT</strong>
+      <span>Projects</span>
+    </div>
 
-<div class="hero-buttons">
+    <div>
+      <strong>IT</strong>
+      <span>Career Focus</span>
+    </div>
 
-<button onclick="showSlide('projects')">
-View Projects
-</button>
-
-
-<button class="outline">
-Download Resume
-</button>
-
-</div>
-
-
-
-
-<div class="social-icons">
-
-<a>
-<i class="fab fa-github"></i>
-</a>
-
-
-<a>
-<i class="fab fa-linkedin"></i>
-</a>
-
-
-<a>
-<i class="fa-solid fa-envelope"></i>
-</a>
-
-
-</div>
-
-
-
-</div>
-
-
-
-
-
-
-
-<div class="profile-area">
-
-
-<div class="profile-ring">
-
-<div class="profile-photo">
-
-VC
-
-</div>
-
-</div>
-
-
-
-<div class="role-card">
-
-Electronics Engineer
-
-</div>
-
-
-
-</div>
-
-
-
-
-</div>
-
+  </div>
 
 </section>
 
 
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="section">
+
+  <div class="section-heading reveal">
+
+    <span>01 — ABOUT ME</span>
+
+    <h2>
+      From electronics
+      <em>to technology.</em>
+    </h2>
+
+  </div>
 
 
+  <div class="about-grid">
+
+    <div class="about-text reveal">
+
+      <p class="lead">
+        I am a B.Tech ECE student who is building a strong
+        foundation for a career in IT and software.
+      </p>
+
+      <p>
+        My background in Electronics & Communication Engineering
+        gave me practical exposure to sensors, embedded systems,
+        Arduino and hardware-based problem solving.
+      </p>
+
+      <p>
+        Alongside my electronics experience, I developed an
+        interest in software development and completed a Full
+        Stack Development internship where I gained practical
+        exposure to web technologies and software projects.
+      </p>
+
+      <p>
+        Currently, I am expanding my skills in Python,
+        ServiceNow, ITSM and modern software technologies.
+      </p>
+
+    </div>
 
 
+    <div class="about-card reveal">
 
-<!-- ABOUT -->
+      <div class="about-icon">⚡</div>
 
+      <h3>My Mindset</h3>
 
-<section class="slide" id="about">
+      <p>
+        I believe in learning by building practical projects
+        and continuously improving my technical skills.
+      </p>
 
+      <div class="qualities">
 
-<h1>
-About Me
-</h1>
+        <span>✓ Quick Learner</span>
+        <span>✓ Problem Solver</span>
+        <span>✓ Team Player</span>
+        <span>✓ Adaptable</span>
+        <span>✓ Curious</span>
+        <span>✓ Hard Working</span>
 
+      </div>
 
-<div class="glass-card">
+    </div>
 
-
-<p>
-
-I am V Chandu, a passionate Electronics and Communication
-Engineering student.
-
-I have interest in Software Development, Artificial
-Intelligence, Web Technologies, IoT and Embedded Systems.
-
-I enjoy solving problems and creating innovative projects.
-
-</p>
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-
-
-<!-- EDUCATION -->
-
-
-<section class="slide" id="education">
-
-
-<h1>
-Education 🎓
-</h1>
-
-
-<div class="timeline">
-
-
-<div class="glass-card">
-
-<h3>
-B.Tech ECE
-</h3>
-
-<p>
-Bharat Institute of Engineering and Technology
-</p>
-
-</div>
-
-
-
-<div class="glass-card">
-
-<h3>
-Diploma ECE
-</h3>
-
-<p>
-TRR College of Technology
-</p>
-
-</div>
-
-
-
-</div>
-
+  </div>
 
 </section>
 
 
+<!-- ================= CURRENT FOCUS ================= -->
 
+<section class="focus-section">
 
+  <div class="focus reveal">
 
+    <div>
 
+      <span class="focus-label">
+        CURRENTLY LEARNING
+      </span>
 
-<!-- SKILLS -->
+      <h2>
+        Building my next level in
+        <strong>IT & Software</strong>
+      </h2>
 
+      <p>
+        Python • ServiceNow • ITSM • JavaScript • Web Development
+      </p>
 
-<section class="slide" id="skills">
+    </div>
 
+    <div class="focus-symbol">
+      &lt;/&gt;
+    </div>
 
-<h1>
-Technical Skills ⚡
-</h1>
-
-
-
-<div class="skill-container">
-
-
-<div class="skill-card">
-
-<i class="fa-brands fa-html5"></i>
-
-<h3>
-Frontend
-</h3>
-
-<p>
-HTML • CSS • JavaScript
-</p>
-
-</div>
-
-
-
-
-<div class="skill-card">
-
-<i class="fa-brands fa-java"></i>
-
-<h3>
-Programming
-</h3>
-
-<p>
-Java • C
-</p>
-
-</div>
-
-
-
-
-<div class="skill-card">
-
-<i class="fa-solid fa-microchip"></i>
-
-<h3>
-Embedded
-</h3>
-
-<p>
-IoT • Arduino • Sensors
-</p>
-
-</div>
-
-
-
-
-<div class="skill-card">
-
-<i class="fa-solid fa-brain"></i>
-
-<h3>
-AI
-</h3>
-
-<p>
-Machine Learning Basics
-</p>
-
-</div>
-
-
-
-</div>
-
+  </div>
 
 </section>
 
 
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="section">
+
+  <div class="section-heading reveal">
+
+    <span>02 — SKILLS</span>
+
+    <h2>
+      My technical
+      <em>toolkit.</em>
+    </h2>
+
+  </div>
 
 
+  <div class="skills-grid">
 
 
-
-<!-- PROJECTS -->
-
-
-<section class="slide" id="projects">
-
-
-<h1>
-Featured Projects 🚀
-</h1>
+    <div class="skill reveal">
+      <div class="skill-icon">PY</div>
+      <h3>Python</h3>
+      <p>Learning</p>
+    </div>
 
 
-
-<div class="project-container">
-
-
-<div class="project-card">
-
-
-<h3>
-Obstacle Avoider Robot
-</h3>
-
-<p>
-Arduino based smart vehicle using ultrasonic sensors.
-</p>
+    <div class="skill reveal">
+      <div class="skill-icon">JS</div>
+      <h3>JavaScript</h3>
+      <p>Basic</p>
+    </div>
 
 
-<button>
-Details
-</button>
+    <div class="skill reveal">
+      <div class="skill-icon">HT</div>
+      <h3>HTML</h3>
+      <p>Basic</p>
+    </div>
 
 
-</div>
+    <div class="skill reveal">
+      <div class="skill-icon">CS</div>
+      <h3>CSS</h3>
+      <p>Basic</p>
+    </div>
 
 
+    <div class="skill reveal">
+      <div class="skill-icon">SN</div>
+      <h3>ServiceNow</h3>
+      <p>Learning</p>
+    </div>
 
 
-<div class="project-card">
+    <div class="skill reveal">
+      <div class="skill-icon">IT</div>
+      <h3>ITSM</h3>
+      <p>Learning</p>
+    </div>
 
 
-<h3>
-Alcohol Detector System
-</h3>
-
-<p>
-MQ-3 sensor based safety monitoring system.
-</p>
+    <div class="skill reveal">
+      <div class="skill-icon">C</div>
+      <h3>C Programming</h3>
+      <p>Basic</p>
+    </div>
 
 
-<button>
-Details
-</button>
+    <div class="skill reveal">
+      <div class="skill-icon">GH</div>
+      <h3>Git & GitHub</h3>
+      <p>Basic</p>
+    </div>
 
 
-</div>
+    <div class="skill reveal">
+      <div class="skill-icon">IoT</div>
+      <h3>IoT</h3>
+      <p>Practical</p>
+    </div>
 
 
+    <div class="skill reveal">
+      <div class="skill-icon">ARD</div>
+      <h3>Arduino</h3>
+      <p>Practical</p>
+    </div>
 
 
-<div class="project-card">
+    <div class="skill reveal">
+      <div class="skill-icon">PCB</div>
+      <h3>PCB Design</h3>
+      <p>Experience</p>
+    </div>
 
 
-<h3>
-Heart Rate Monitoring
-</h3>
+    <div class="skill reveal">
+      <div class="skill-icon">VS</div>
+      <h3>VS Code</h3>
+      <p>Using</p>
+    </div>
 
-<p>
-Real-time health monitoring using sensors.
-</p>
-
-
-<button>
-Details
-</button>
-
-
-</div>
-
-
-</div>
-
+  </div>
 
 </section>
 
 
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="section">
+
+  <div class="section-heading reveal">
+
+    <span>03 — PROJECTS</span>
+
+    <h2>
+      Projects that
+      <em>show what I can build.</em>
+    </h2>
+
+  </div>
 
 
+  <div class="projects">
 
 
+    <!-- PROJECT 1 -->
+
+    <article class="project reveal">
+
+      <div class="project-header">
+        <span>01</span>
+        <span>HEALTHCARE</span>
+      </div>
+
+      <div class="project-icon">♥</div>
+
+      <h3>
+        Real-Time Heart Rate Monitoring System
+      </h3>
+
+      <p>
+        A sensor-based monitoring system designed to measure
+        and display real-time heart rate information.
+      </p>
+
+      <div class="tags">
+        <span>Arduino</span>
+        <span>Sensor</span>
+        <span>IoT</span>
+        <span>Embedded</span>
+      </div>
+
+    </article>
 
 
-<!-- EXPERIENCE -->
+    <!-- PROJECT 2 -->
+
+    <article class="project reveal">
+
+      <div class="project-header">
+        <span>02</span>
+        <span>SAFETY</span>
+      </div>
+
+      <div class="project-icon">⌁</div>
+
+      <h3>
+        Alcohol Detection System
+      </h3>
+
+      <p>
+        An embedded safety project using the MQ-3 sensor
+        to detect alcohol presence and provide an alert.
+      </p>
+
+      <div class="tags">
+        <span>MQ-3</span>
+        <span>Arduino</span>
+        <span>Sensors</span>
+        <span>C</span>
+      </div>
+
+    </article>
 
 
-<section class="slide" id="experience">
+    <!-- PROJECT 3 -->
+
+    <article class="project reveal">
+
+      <div class="project-header">
+        <span>03</span>
+        <span>ROBOTICS</span>
+      </div>
+
+      <div class="project-icon">↯</div>
+
+      <h3>
+        Obstacle Avoider Vehicle
+      </h3>
+
+      <p>
+        An autonomous vehicle that detects obstacles and
+        changes direction to avoid collisions.
+      </p>
+
+      <div class="tags">
+        <span>Arduino</span>
+        <span>Robotics</span>
+        <span>Sensors</span>
+      </div>
+
+    </article>
 
 
-<h1>
-Experience 💼
-</h1>
+    <!-- PROJECT 4 -->
+
+    <article class="project reveal">
+
+      <div class="project-header">
+        <span>04</span>
+        <span>AUTOMATION</span>
+      </div>
+
+      <div class="project-icon">◫</div>
+
+      <h3>
+        Automated Fluid Level & Flow Tracking
+      </h3>
+
+      <p>
+        A monitoring and automation project designed to
+        track fluid levels and flow using sensors.
+      </p>
+
+      <div class="tags">
+        <span>IoT</span>
+        <span>Automation</span>
+        <span>Sensors</span>
+      </div>
+
+    </article>
 
 
-<div class="glass-card">
+    <!-- PROJECT 5 -->
 
+    <article class="project featured reveal">
 
-<h3>
-Internships & Learning
-</h3>
+      <div class="project-header">
+        <span>05</span>
+        <span>SOFTWARE • IN PROGRESS</span>
+      </div>
 
+      <div class="featured-content">
 
-<p>
+        <div>
 
-• Electronics & PCB Design
+          <div class="project-icon">
+            &lt;/&gt;
+          </div>
 
-<br><br>
+          <h3>
+            ServiceNow ITSM Practice Project
+          </h3>
 
-• Full Stack Development Learning
+          <p>
+            Currently learning and developing a ServiceNow-based
+            IT service management solution focused on incident
+            tracking, workflow automation and reducing manual
+            process steps.
+          </p>
 
-<br><br>
+          <div class="tags">
+            <span>ServiceNow</span>
+            <span>ITSM</span>
+            <span>Workflows</span>
+            <span>Automation</span>
+          </div>
 
-• Web Development Projects
+        </div>
 
-</p>
+        <div class="featured-number">
+          05
+        </div>
 
+      </div>
 
-</div>
+    </article>
 
+  </div>
 
 </section>
 
 
+<!-- ================= EXPERIENCE ================= -->
+
+<section id="experience" class="section">
+
+  <div class="section-heading reveal">
+
+    <span>04 — EXPERIENCE</span>
+
+    <h2>
+      Experience &
+      <em>learning journey.</em>
+    </h2>
+
+  </div>
 
 
+  <div class="timeline">
 
 
+    <div class="timeline-item reveal">
+
+      <div class="timeline-date">
+        2026
+      </div>
+
+      <div class="timeline-dot"></div>
+
+      <div class="timeline-content">
+
+        <span>INTERNSHIP</span>
+
+        <h3>
+          Full Stack Development Intern
+        </h3>
+
+        <h4>
+          Thiranex • Remote
+        </h4>
+
+        <p>
+          Gained practical exposure to software development,
+          web technologies, programming and project implementation.
+        </p>
+
+      </div>
+
+    </div>
 
 
-<!-- CERTIFICATES -->
+    <div class="timeline-item reveal">
+
+      <div class="timeline-date">
+        2026
+      </div>
+
+      <div class="timeline-dot"></div>
+
+      <div class="timeline-content">
+
+        <span>CURRENT LEARNING</span>
+
+        <h3>
+          IT • Python • ServiceNow
+        </h3>
+
+        <h4>
+          Self Learning & Practical Development
+        </h4>
+
+        <p>
+          Building foundational knowledge in Python, ServiceNow,
+          ITSM, JavaScript, workflows and automation.
+        </p>
+
+      </div>
+
+    </div>
 
 
-<section class="slide" id="certificates">
+    <div class="timeline-item reveal">
 
+      <div class="timeline-date">
+        2023
+      </div>
 
-<h1>
-Certificates 🏆
-</h1>
+      <div class="timeline-dot"></div>
 
+      <div class="timeline-content">
 
-<div class="glass-card">
+        <span>INTERNSHIP</span>
 
+        <h3>
+          Electronics Intern — PCB Design
+        </h3>
 
-<p>
+        <h4>
+          IndusTech Solutions
+        </h4>
 
-🏅 Robotics Design & Development
+        <p>
+          Gained hands-on exposure to electronics,
+          PCB-related work and technical problem solving.
+        </p>
 
-<br><br>
+      </div>
 
-🏅 Virtual Labs Workshop
+    </div>
 
-<br><br>
-
-🏅 Technical Learning Certifications
-
-</p>
-
-
-</div>
-
+  </div>
 
 </section>
 
 
+<!-- ================= EDUCATION ================= -->
+
+<section id="education" class="section">
+
+  <div class="section-heading reveal">
+
+    <span>05 — EDUCATION</span>
+
+    <h2>
+      Academic
+      <em>foundation.</em>
+    </h2>
+
+  </div>
 
 
+  <div class="education-grid">
 
 
+    <div class="education-card reveal">
+
+      <div class="education-top">
+        <span>CURRENT</span>
+        <strong>01</strong>
+      </div>
+
+      <h3>
+        B.Tech — Electronics & Communication Engineering
+      </h3>
+
+      <p>
+        Bharat Institute of Engineering and Technology,
+        Hyderabad
+      </p>
+
+      <small>
+        2024 — Present
+      </small>
+
+    </div>
 
 
-<!-- CONTACT -->
+    <div class="education-card reveal">
 
+      <div class="education-top">
+        <span>COMPLETED</span>
+        <strong>02</strong>
+      </div>
 
-<section class="slide" id="contact">
+      <h3>
+        Diploma — Electronics & Communication Engineering
+      </h3>
 
+      <p>
+        TRR College of Technology, Hyderabad
+      </p>
 
-<h1>
-Contact Me 📩
-</h1>
+      <small>
+        Completed
+      </small>
 
+    </div>
 
-<div class="glass-card">
-
-
-<p>
-
-Let's connect and create something amazing.
-
-<br><br>
-
-Email:
-yourmail@gmail.com
-
-</p>
-
-
-<button>
-Send Message
-</button>
-
-
-</div>
-
+  </div>
 
 </section>
 
 
+<!-- ================= CERTIFICATIONS ================= -->
+
+<section class="section">
+
+  <div class="section-heading reveal">
+
+    <span>06 — CERTIFICATIONS</span>
+
+    <h2>
+      Learning beyond
+      <em>the classroom.</em>
+    </h2>
+
+  </div>
 
 
+  <div class="certificates">
 
 
+    <div class="certificate reveal">
+
+      <div class="certificate-icon">01</div>
+
+      <div>
+        <h3>
+          Robotics Design & Development
+        </h3>
+
+        <p>
+          Practical robotics and embedded systems learning.
+        </p>
+      </div>
+
+    </div>
 
 
-<!-- Navigation Dots -->
+    <div class="certificate reveal">
+
+      <div class="certificate-icon">02</div>
+
+      <div>
+        <h3>
+          Virtual Labs Workshop
+        </h3>
+
+        <p>
+          Technical learning through virtual laboratory tools.
+        </p>
+      </div>
+
+    </div>
 
 
-<div class="dots">
+    <div class="certificate reveal">
 
-<span onclick="showSlide('home')"></span>
+      <div class="certificate-icon">03</div>
 
-<span onclick="showSlide('about')"></span>
+      <div>
+        <h3>
+          Full Stack Development Internship
+        </h3>
 
-<span onclick="showSlide('education')"></span>
+        <p>
+          Thiranex — Remote internship experience.
+        </p>
+      </div>
 
-<span onclick="showSlide('skills')"></span>
+    </div>
 
-<span onclick="showSlide('projects')"></span>
+  </div>
 
-<span onclick="showSlide('experience')"></span>
-
-<span onclick="showSlide('certificates')"></span>
-
-<span onclick="showSlide('contact')"></span>
-
-</div>
-
-
+</section>
 
 
-<script src="script.js"></script>
+<!-- ================= RESUME CTA ================= -->
+
+<section class="resume-section">
+
+  <div class="resume-card reveal">
+
+    <div>
+
+      <span>MY RESUME</span>
+
+      <h2>
+        Want to know more
+        <em>about me?</em>
+      </h2>
+
+      <p>
+        View my complete resume for my education, experience,
+        skills, projects and certifications.
+      </p>
+
+    </div>
+
+    <div class="resume-actions">
+
+      <a href="Chandu_V_Resume.pdf"
+         target="_blank"
+         class="btn secondary">
+        View Resume ↗
+      </a>
+
+      <a href="Chandu_V_Resume.pdf"
+         download="Chandu_V_Resume.pdf"
+         class="btn primary">
+        Download Resume ↓
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
 
 
-</body>
-</html>
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact">
+
+  <div class="contact-inner">
+
+    <div class="section-heading reveal">
+
+      <span>07 — CONTACT</span>
+
+      <h2>
+        Let's
+        <em>connect.</em>
+      </h2>
+
+    </div>
+
+    <p class="contact-intro reveal">
+      Looking for internship opportunities, technical projects
+      and opportunities where I can learn and contribute.
+    </p>
+
+
+    <div class="contact-grid">
+
+
+      <!-- CONTACT INFO -->
+
+      <div class="contact-info reveal">
+
+
+        <!-- Replace email -->
+
+        <a href="mailto:YOUR_EMAIL@gmail.com"
+           class="contact-item">
+
+          <div class="contact-icon">✉</div>
+
+          <div>
+
+            <small>EMAIL</small>
+
+            <strong>
+              YOUR_EMAIL@gmail.com
+            </strong>
+
+          </div>
+
+        </a>
+
+
+        <a href="https://github.com/Chandu122333"
+           target="_blank"
+           class="contact-item">
+
+          <div class="contact-icon">
+            GH
+          </div>
+
+          <div>
+
+            <small>GITHUB</small>
+
+            <strong>
+              Chandu122333
+            </strong>
+
+          </div>
+
+        </a>
+
+
+        <!-- Replace LinkedIn -->
+
+        <a href="YOUR_LINKEDIN_URL"
+           target="_blank"
+           class="contact-item">
+
+          <div class="contact-icon">
+            in
+          </div>
+
+          <div>
+
+            <small>LINKEDIN</small>
+
+            <strong>
+              Connect with me
+            </strong>
+
+          </div>
+
+        </a>
+
+      </div>
+
+
+      <!-- MESSAGE FORM -->
+
+      <form
+        class="message-form reveal"
+        action="https://formsubmit.co/YOUR_EMAIL@gmail.com"
+        method="POST">
+
+        <input
+          type="hidden"
+          name="_subject"
+          value="New Portfolio Message - Chandu V">
+
+        <input
+          type="hidden"
+          name="_template"
+          value="table">
+
+        <input
+          type="hidden"
+          name="_captcha"
+          value="false">
+
+        <input
+          type="hidden"
+          name="_next"
+          value="https://chandu122333.github.io/portfolio/">
+
+        <div class="form-group">
+
+          <label>Your Name</label>
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Enter your name"
+            required>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label>Your Email</label>
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label>Message</label>
+
+          <textarea
+            name="message"
+            placeholder="Write your message..."
+            required></textarea>
+
+        </div>
+
+
+        <button class="send-btn" type="submit">
+
+          Send Message
+
+          <span>↗</span>
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+  <div class="footer-brand">
+
+    <strong>Chandu V</strong>
+
+    <span>
+      ECE Engineer • IT & Software
+    </span>
+
+  </div>
+
+  <p>
+    © <span id="year"></span> Chandu V
+  </p>
+
+        </footer>
+        
