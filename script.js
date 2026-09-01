@@ -1,410 +1,162 @@
+/* ================= LOADER ================= */
 
-/* ===================================
-   CHANDU PROFESSIONAL PORTFOLIO JS
-=================================== */
+window.addEventListener("load", () => {
 
+  const loader = document.getElementById("loader");
 
-"use strict";
+  setTimeout(() => {
+    loader.classList.add("hide");
+  }, 500);
 
-
-
-// SIDE MENU
-
-
-const sideMenu = document.getElementById("sideMenu");
+});
 
 
-function openMenu(){
+/* ================= MOBILE MENU ================= */
 
-    sideMenu.classList.add("active");
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
 
-}
+menuBtn.addEventListener("click", () => {
 
+  navLinks.classList.toggle("active");
 
+  menuBtn.textContent =
+    navLinks.classList.contains("active")
+      ? "✕"
+      : "☰";
 
-function closeMenu(){
-
-    sideMenu.classList.remove("active");
-
-}
-
-
-
-
-// SLIDE SYSTEM
+});
 
 
-const slides = [
+/* CLOSE MENU AFTER CLICK */
 
-"home",
-"about",
-"education",
-"skills",
-"projects",
-"experience",
-"certificates",
-"contact"
+document.querySelectorAll("#navLinks a").forEach(link => {
 
-];
+  link.addEventListener("click", () => {
 
+    navLinks.classList.remove("active");
 
-let currentSlide = 0;
+    menuBtn.textContent = "☰";
+
+  });
+
+});
 
 
+/* ================= SCROLL REVEAL ================= */
 
-function showSlide(id){
+const revealElements =
+  document.querySelectorAll(".reveal");
+
+const observer =
+  new IntersectionObserver(
+
+    entries => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("visible");
+
+          observer.unobserve(entry.target);
+
+        }
+
+      });
+
+    },
+
+    {
+      threshold: 0.12
+    }
+
+  );
 
 
-    document.querySelectorAll(".slide")
-    .forEach(slide=>{
+revealElements.forEach(element => {
 
-        slide.classList.remove("active");
+  observer.observe(element);
 
-    });
-
+});
 
 
-    let selected = document.getElementById(id);
+/* ================= BACK TO TOP ================= */
+
+const topBtn =
+  document.getElementById("topBtn");
+
+window.addEventListener("scroll", () => {
+
+  if (window.scrollY > 500) {
+
+    topBtn.classList.add("show");
+
+  } else {
+
+    topBtn.classList.remove("show");
+
+  }
+
+});
 
 
-    if(selected){
+topBtn.addEventListener("click", () => {
 
-        selected.classList.add("active");
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+});
+
+
+/* ================= YEAR ================= */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+
+/* ================= ACTIVE NAV ================= */
+
+const sections =
+  document.querySelectorAll("section[id]");
+
+const navItems =
+  document.querySelectorAll("#navLinks a");
+
+window.addEventListener("scroll", () => {
+
+  let current = "";
+
+  sections.forEach(section => {
+
+    const sectionTop =
+      section.offsetTop - 160;
+
+    if (window.scrollY >= sectionTop) {
+
+      current =
+        section.getAttribute("id");
 
     }
 
+  });
 
 
-    currentSlide = slides.indexOf(id);
+  navItems.forEach(link => {
 
+    link.classList.remove("active");
 
-    updateDots();
+    if (
+      link.getAttribute("href") ===
+      "#" + current
+    ) {
 
+      link.classList.add("active");
 
-    closeMenu();
+    }
 
-}
-
-
-
-
-// DOT UPDATE
-
-
-function updateDots(){
-
-
-let dots=document.querySelectorAll(".dots span");
-
-
-dots.forEach(dot=>{
-
-dot.style.opacity="0.5";
-
-dot.style.transform="scale(1)";
+  });
 
 });
-
-
-
-if(dots[currentSlide]){
-
-
-dots[currentSlide].style.opacity="1";
-
-dots[currentSlide].style.transform="scale(1.4)";
-
-
-}
-
-
-
-}
-
-
-
-
-
-
-
-// AUTO SLIDER
-
-
-setInterval(()=>{
-
-
-currentSlide++;
-
-
-if(currentSlide >= slides.length){
-
-currentSlide=0;
-
-}
-
-
-
-showSlide(slides[currentSlide]);
-
-
-
-},6000);
-
-
-
-
-
-
-
-
-
-// TYPING EFFECT
-
-
-const words=[
-
-"Software Developer",
-
-"AI Enthusiast",
-
-"IoT Explorer",
-
-"ECE Engineer"
-
-];
-
-
-let wordIndex=0;
-
-let charIndex=0;
-
-let typingElement=document.getElementById("typing");
-
-
-
-function typeEffect(){
-
-
-if(charIndex < words[wordIndex].length){
-
-
-typingElement.innerHTML +=
-words[wordIndex].charAt(charIndex);
-
-
-charIndex++;
-
-
-setTimeout(typeEffect,100);
-
-
-}
-
-
-else{
-
-
-setTimeout(()=>{
-
-
-typingElement.innerHTML="";
-
-
-charIndex=0;
-
-
-wordIndex++;
-
-
-if(wordIndex >= words.length){
-
-wordIndex=0;
-
-}
-
-
-typeEffect();
-
-
-
-},1500);
-
-
-}
-
-
-
-}
-
-
-
-window.onload=()=>{
-
-typeEffect();
-
-updateDots();
-
-};
-
-
-
-
-
-
-
-// CLOSE MENU WHEN CLICK OUTSIDE
-
-
-document.addEventListener("click",(e)=>{
-
-
-let button=document.querySelector(".menu-btn");
-
-
-if(
-
-!sideMenu.contains(e.target)
-
-&&
-
-!button.contains(e.target)
-
-){
-
-
-closeMenu();
-
-
-}
-
-
-
-});
-
-
-
-
-
-
-
-
-
-// MOBILE SWIPE SLIDES
-
-
-let startX=0;
-
-
-
-document.addEventListener(
-"touchstart",
-(e)=>{
-
-startX=e.touches[0].clientX;
-
-});
-
-
-
-
-
-document.addEventListener(
-"touchend",
-(e)=>{
-
-
-let endX=e.changedTouches[0].clientX;
-
-
-if(startX-endX > 80){
-
-
-currentSlide++;
-
-
-if(currentSlide>=slides.length){
-
-currentSlide=0;
-
-}
-
-
-showSlide(slides[currentSlide]);
-
-
-}
-
-
-
-
-if(endX-startX > 80){
-
-
-currentSlide--;
-
-
-if(currentSlide<0){
-
-currentSlide=slides.length-1;
-
-}
-
-
-showSlide(slides[currentSlide]);
-
-
-}
-
-
-
-});
-
-
-
-
-
-
-
-// FLOATING PARTICLES
-
-
-function createParticle(){
-
-
-let particle=document.createElement("div");
-
-
-particle.className="particle";
-
-
-particle.innerHTML="✨";
-
-
-particle.style.left=
-Math.random()*100+"vw";
-
-
-particle.style.fontSize=
-(Math.random()*20+10)+"px";
-
-
-
-document.body.appendChild(particle);
-
-
-
-setTimeout(()=>{
-
-
-particle.remove();
-
-
-},5000);
-
-
-
-}
-
-
-
-setInterval(createParticle,700);
