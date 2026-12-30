@@ -4,348 +4,353 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="V Chandu - ECE Student, Aspiring Software Developer and Embedded Systems Enthusiast">
 <title>V Chandu | Portfolio</title>
-
+<meta name="description" content="V Chandu - ECE Student, Python Learner and Full Stack Development Intern">
 <style>
+:root{
+ --bg:#07111f;--panel:#101f33;--blue:#38bdf8;
+ --text:#f1f5f9;--muted:#a8b6c8;--line:#23364d;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  font-family:Arial,sans-serif;
-  background:#080d19;
-  color:#f1f5f9;
-  line-height:1.7;
+ font-family:Arial,sans-serif;background:var(--bg);
+ color:var(--text);min-height:100vh;
 }
-a{text-decoration:none;color:inherit}
 header{
-  position:sticky;top:0;z-index:100;
-  background:#080d19f5;
-  border-bottom:1px solid #263750;
-  padding:15px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+ position:sticky;top:0;z-index:10;
+ background:rgba(7,17,31,.94);
+ border-bottom:1px solid var(--line);
+ backdrop-filter:blur(12px);
 }
-.logo{font-size:23px;font-weight:bold;color:#60a5fa}
-nav{display:flex;gap:17px;flex-wrap:wrap}
-nav a{font-size:13px;color:#cbd5e1}
-nav a:hover{color:#60a5fa}
-section{padding:75px 9%;scroll-margin-top:65px}
+.nav{
+ max-width:1100px;margin:auto;padding:17px 22px;
+ display:flex;justify-content:space-between;align-items:center;
+}
+.logo{font-size:23px;font-weight:800;color:var(--blue)}
+.nav-links{display:flex;gap:8px;flex-wrap:wrap}
+.nav button{
+ background:transparent;color:var(--muted);
+ border:0;padding:10px 12px;border-radius:8px;
+ cursor:pointer;font-size:14px;
+}
+.nav button:hover,.nav button.active{
+ background:#17324b;color:var(--blue)
+}
+main{max-width:1050px;margin:auto;padding:35px 22px 70px}
+.page{display:none;animation:appear .35s ease}
+.page.active{display:block}
+@keyframes appear{
+ from{opacity:0;transform:translateY(12px)}
+ to{opacity:1;transform:translateY(0)}
+}
 .hero{
-  min-height:85vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:flex-start;
+ min-height:70vh;display:flex;flex-direction:column;
+ justify-content:center;align-items:flex-start;
 }
-.tag{color:#60a5fa;font-weight:bold;letter-spacing:2px}
-h1{font-size:clamp(40px,7vw,68px);line-height:1.2;margin:18px 0}
-h1 span,.section-title span{color:#60a5fa}
-.subtitle{font-size:21px;color:#cbd5e1}
-p{color:#a8b6ca;margin:12px 0}
-.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:25px}
+.tag{
+ color:var(--blue);border:1px solid #28516c;
+ background:#10283b;padding:8px 14px;border-radius:30px;
+ display:inline-block;margin-bottom:22px;font-size:13px
+}
+h1{font-size:clamp(38px,7vw,65px);line-height:1.12;margin-bottom:18px}
+h1 span,h2 span{color:var(--blue)}
+.hero p,.intro{color:var(--muted);line-height:1.8;max-width:680px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
 .btn{
-  display:inline-block;
-  padding:12px 22px;
-  background:#2563eb;
-  color:white;
-  border-radius:7px;
-  font-weight:bold;
+ display:inline-block;text-decoration:none;
+ padding:13px 20px;border-radius:9px;font-weight:700;
+ background:var(--blue);color:#06111d;border:1px solid var(--blue);
+ cursor:pointer
 }
-.btn.outline{background:transparent;border:1px solid #60a5fa}
-.btn:hover{opacity:.8}
-.section-title{font-size:32px;margin-bottom:28px}
-.card{
-  background:#111c30;
-  border:1px solid #263750;
-  padding:23px;
-  border-radius:13px;
-  margin-bottom:18px;
-}
-.card h3{color:#93c5fd;margin-bottom:8px}
+.btn.outline{background:transparent;color:var(--blue)}
+.btn:hover{transform:translateY(-2px);opacity:.9}
+h2{font-size:34px;margin:10px 0 18px}
+.section-head{margin-bottom:28px}
 .grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:18px;
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:17px;margin-top:25px
 }
-.skill-list{display:flex;flex-wrap:wrap;gap:10px}
-.skill{
-  background:#172d4d;
-  border:1px solid #31517a;
-  color:#bfdbfe;
-  padding:8px 14px;
-  border-radius:7px;
+.card{
+ background:var(--panel);border:1px solid var(--line);
+ border-radius:15px;padding:23px;transition:.25s
 }
-.date{color:#60a5fa;font-size:13px;font-weight:bold}
-ul{padding-left:20px;color:#a8b6ca}
-li{margin:6px 0}
-.contact{text-align:center}
-.contact a:not(.btn){color:#60a5fa}
-.resume-box{text-align:center}
+.card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.card h3{color:var(--blue);margin-bottom:12px}
+.card p{color:var(--muted);line-height:1.7;font-size:14px}
+.pill{
+ display:inline-block;padding:8px 12px;margin:5px;
+ border:1px solid var(--line);border-radius:20px;
+ color:#d8e7f5;font-size:13px
+}
+.info{margin:17px 0;color:var(--muted);line-height:1.9}
+.info strong{color:var(--text)}
+.timeline{border-left:2px solid var(--blue);padding-left:22px}
+.timeline .card{margin-bottom:18px}
+.project{cursor:pointer}
+.project-detail{
+ display:none;margin-top:15px;padding-top:15px;
+ border-top:1px solid var(--line);color:var(--muted);
+ line-height:1.7
+}
+.project.open .project-detail{display:block}
+.project small{color:var(--blue)}
+a{color:var(--blue)}
+.resume-actions{margin:20px 0;display:flex;gap:12px;flex-wrap:wrap}
 .resume-frame{
-  width:100%;
-  height:700px;
-  border:1px solid #31517a;
-  border-radius:10px;
-  background:white;
-  margin-top:20px;
+ width:100%;height:700px;background:white;
+ border:1px solid var(--line);border-radius:12px
 }
+.contact-link{
+ display:block;text-decoration:none;color:var(--text);
+ background:var(--panel);padding:17px;border-radius:10px;
+ border:1px solid var(--line);margin:12px 0
+}
+.contact-link:hover{border-color:var(--blue)}
 footer{
-  text-align:center;
-  padding:25px;
-  border-top:1px solid #263750;
-  color:#94a3b8;
+ text-align:center;border-top:1px solid var(--line);
+ padding:25px;color:var(--muted);font-size:13px
 }
 @media(max-width:650px){
-  header{flex-direction:column;gap:10px;padding:13px 5%}
-  nav{justify-content:center;gap:12px}
-  section{padding:55px 6%}
-  .resume-frame{height:500px}
+ .nav{align-items:flex-start;gap:12px;flex-direction:column}
+ .nav-links{gap:3px}
+ .nav button{padding:9px 10px;font-size:12px}
+ main{padding:28px 16px 55px}
+ .resume-frame{height:500px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">V CHANDU.</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#education">Education</a>
-    <a href="#internships">Internships</a>
-    <a href="#projects">Projects</a>
-    <a href="#resume">Resume</a>
-    <a href="#contact">Contact</a>
-  </nav>
+ <nav class="nav">
+  <div class="logo">VC.</div>
+  <div class="nav-links">
+   <button class="active" onclick="showPage('home',this)">Home</button>
+   <button onclick="showPage('about',this)">About</button>
+   <button onclick="showPage('skills',this)">Skills</button>
+   <button onclick="showPage('education',this)">Education</button>
+   <button onclick="showPage('internships',this)">Internships</button>
+   <button onclick="showPage('projects',this)">Projects</button>
+   <button onclick="showPage('resume',this)">Resume</button>
+   <button onclick="showPage('contact',this)">Contact</button>
+  </div>
+ </nav>
 </header>
 
-<!-- HOME -->
-<section class="hero" id="home">
+<main>
+
+<section id="home" class="page active">
+ <div class="hero">
   <div class="tag">WELCOME TO MY PORTFOLIO</div>
-  <h1>Hello, I'm<br><span>V Chandu</span></h1>
-  <div class="subtitle">ECE Student | Python Learner | Aspiring Developer</div>
+  <h1>Hi, I'm <span>V Chandu</span></h1>
+  <h2>ECE Student | Technology Enthusiast</h2>
   <p>
-    Exploring Software Development, Embedded Systems
-    and Emerging Technologies. Passionate about learning
-    and building practical projects.
+   Final-year Electronics and Communication Engineering student
+   interested in software development, Python, embedded systems
+   and modern technology. Always learning and building new skills.
   </p>
-  <div class="buttons">
-    <a class="btn" href="#projects">Explore My Projects</a>
-    <a class="btn outline" href="#resume">View My Resume</a>
+  <div class="actions">
+   <button class="btn" onclick="showPage('projects')">Explore My Projects</button>
+   <button class="btn outline" onclick="showPage('contact')">Contact Me</button>
   </div>
+ </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-  <h2 class="section-title">About <span>Me</span></h2>
+<section id="about" class="page">
+ <div class="section-head">
+  <div class="tag">GET TO KNOW ME</div>
+  <h2>About <span>Me</span></h2>
+ </div>
+ <div class="card">
+  <p class="intro">
+   I am V Chandu, a final-year B.Tech student in Electronics and
+   Communication Engineering. I have an interest in both electronics
+   and software technologies. I enjoy learning practical skills,
+   exploring new tools and working on technology-based projects.
+   My goal is to begin my professional career and continue growing
+   as a technology professional.
+  </p>
+  <div class="info">
+   <p><strong>Degree:</strong> B.Tech – ECE</p>
+   <p><strong>College:</strong> Bharat Institute of Engineering and Technology</p>
+   <p><strong>Graduation:</strong> 2027 (Expected)</p>
+   <p><strong>Location:</strong> Hyderabad, Telangana</p>
+  </div>
+ </div>
+</section>
+
+<section id="skills" class="page">
+ <div class="tag">WHAT I KNOW</div>
+ <h2>My <span>Skills</span></h2>
+ <p class="intro">Technologies and tools I have learned or am currently learning.</p>
+ <div class="grid">
   <div class="card">
-    <p>
-      I am V Chandu, a final-year Electronics and Communication
-      Engineering student at Bharat Institute of Engineering
-      and Technology, Hyderabad.
-    </p>
-    <p>
-      I have basic knowledge of Python, HTML, CSS and
-      Embedded C. I have completed internships in Full Stack
-      Development and Electronics.
-    </p>
-    <p>
-      I am interested in Software Development, Embedded
-      Systems and practical technology projects. I continuously
-      work on improving my technical skills.
-    </p>
+   <h3>Programming</h3>
+   <span class="pill">Python – Learning</span>
+   <span class="pill">C Basics</span>
+   <span class="pill">Embedded C Basics</span>
   </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <h2 class="section-title">Technical <span>Skills</span></h2>
   <div class="card">
-    <h3>Programming</h3>
-    <div class="skill-list">
-      <span class="skill">Python - Basic</span>
-      <span class="skill">Embedded C - Basic</span>
-    </div>
-    <br>
-    <h3>Web Technologies</h3>
-    <div class="skill-list">
-      <span class="skill">HTML</span>
-      <span class="skill">CSS</span>
-    </div>
-    <br>
-    <h3>Tools</h3>
-    <div class="skill-list">
-      <span class="skill">VS Code</span>
-      <span class="skill">Arduino IDE</span>
-      <span class="skill">Git</span>
-      <span class="skill">GitHub</span>
-      <span class="skill">MS Office</span>
-    </div>
-    <br>
-    <h3>Core Technical Areas</h3>
-    <div class="skill-list">
-      <span class="skill">Embedded Systems</span>
-      <span class="skill">Microcontrollers</span>
-      <span class="skill">Sensors</span>
-      <span class="skill">Electronics</span>
-    </div>
+   <h3>Web Development</h3>
+   <span class="pill">HTML</span>
+   <span class="pill">CSS</span>
+   <span class="pill">Full Stack – Internship Exposure</span>
   </div>
-</section>
-
-<!-- EDUCATION -->
-<section id="education">
-  <h2 class="section-title">My <span>Education</span></h2>
-
   <div class="card">
-    <div class="date">2024 - 2027</div>
-    <h3>B.Tech - Electronics and Communication Engineering</h3>
-    <p>Bharat Institute of Engineering and Technology, Hyderabad</p>
+   <h3>Electronics</h3>
+   <span class="pill">Arduino IDE</span>
+   <span class="pill">ESP32</span>
+   <span class="pill">Sensors</span>
+   <span class="pill">Embedded Systems</span>
   </div>
-
   <div class="card">
-    <div class="date">2021 - 2024</div>
-    <h3>Diploma - Electronics and Communication Engineering</h3>
-    <p>TRR College of Technology, Meerpet, Hyderabad</p>
+   <h3>Tools</h3>
+   <span class="pill">VS Code</span>
+   <span class="pill">GitHub Basics</span>
+   <span class="pill">MS Office</span>
   </div>
+ </div>
 </section>
 
-<!-- INTERNSHIPS -->
-<section id="internships">
-  <h2 class="section-title">Internship <span>Experience</span></h2>
-
+<section id="education" class="page">
+ <div class="tag">MY ACADEMIC JOURNEY</div>
+ <h2><span>Education</span></h2>
+ <div class="timeline">
   <div class="card">
-    <div class="date">2026</div>
-    <h3>Full Stack Development Intern</h3>
-    <p>Thiranex</p>
-    <ul>
-      <li>Completed Full Stack Development internship.</li>
-      <li>Learned web development concepts.</li>
-      <li>Explored practical software development workflows.</li>
-    </ul>
+   <h3>B.Tech – Electronics and Communication Engineering</h3>
+   <p>Bharat Institute of Engineering and Technology, Hyderabad</p>
+   <p>Expected Graduation: 2027</p>
   </div>
-
   <div class="card">
-    <div class="date">JUNE 2023 - NOVEMBER 2023</div>
-    <h3>Electronics Intern</h3>
-    <p>IndusTech Solutions, Hyderabad</p>
-    <ul>
-      <li>Gained exposure to PCB production processes.</li>
-      <li>Learned about electronic components.</li>
-      <li>Observed electronics manufacturing activities.</li>
-    </ul>
+   <h3>Diploma – Electronics and Communication Engineering</h3>
+   <p>TRR College of Technology, Meerpet, Hyderabad</p>
+   <p>2021 – 2024 | CGPA: 6.36</p>
   </div>
+ </div>
 </section>
 
-<!-- PROJECTS -->
-<section id="projects">
-  <h2 class="section-title">My <span>Projects</span></h2>
-
-  <div class="grid">
-    <div class="card">
-      <h3>RFID School Bus Monitoring and Student Safety System</h3>
-      <p>
-        ESP32-based student monitoring system concept using
-        RFID and GPS to support safer school transportation.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Heart Rate Monitoring System</h3>
-      <p>
-        An electronics project focused on monitoring
-        heart rate using sensors.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Obstacle Avoider Robot</h3>
-      <p>
-        A robot project designed to detect obstacles
-        and change its movement direction.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Alcohol Detection System</h3>
-      <p>
-        A sensor-based electronics project designed
-        to detect alcohol presence.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- RESUME -->
-<section id="resume">
-  <h2 class="section-title">My <span>Resume</span></h2>
-
-  <div class="card resume-box">
-    <h3>V Chandu - Resume</h3>
-    <p>
-      View my resume below or download the PDF
-      to learn more about my education, skills and experience.
-    </p>
-
-    <div class="buttons" style="justify-content:center">
-      <a class="btn" href="resume.pdf" target="_blank">
-        View Resume PDF
-      </a>
-      <a class="btn outline" href="resume.pdf" download>
-        Download Resume
-      </a>
-    </div>
-
-    <iframe
-      class="resume-frame"
-      src="resume.pdf"
-      title="V Chandu Resume">
-    </iframe>
-
-    <p>
-      If the preview does not load,
-      use the View Resume PDF button above.
-    </p>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="contact">
-  <h2 class="section-title">Contact <span>Me</span></h2>
-
+<section id="internships" class="page">
+ <div class="tag">PRACTICAL EXPERIENCE</div>
+ <h2>My <span>Internships</span></h2>
+ <div class="grid">
   <div class="card">
-    <h3>Let's Connect</h3>
-    <p>Email:
-      <a href="mailto:chanduvallepu630@gmail.com">
-        chanduvallepu630@gmail.com
-      </a>
-    </p>
-
-    <p>GitHub:
-      <a href="https://github.com/chandu122333" target="_blank" rel="noopener">
-        github.com/chandu122333
-      </a>
-    </p>
-
-    <p>LinkedIn:
-      <a href="https://www.linkedin.com/in/v-chandu-75a539246/" target="_blank" rel="noopener">
-        Visit My LinkedIn
-      </a>
-    </p>
-
-    <div class="buttons" style="justify-content:center">
-      <a class="btn" href="mailto:chanduvallepu630@gmail.com">
-        Send Me an Email
-      </a>
-    </div>
+   <h3>Thiranex</h3>
+   <p><strong>Full Stack Development Intern</strong></p>
+   <p>Completed an internship focused on Full Stack Development.</p>
   </div>
+  <div class="card">
+   <h3>IndusTech Solutions</h3>
+   <p><strong>Electronics Intern / Training</strong></p>
+   <p>Exposure to PCB production, electronic components and
+   electronics manufacturing processes.</p>
+   <p>Jun – Nov 2023</p>
+  </div>
+ </div>
 </section>
+
+<section id="projects" class="page">
+ <div class="tag">WHAT I HAVE BUILT</div>
+ <h2>My <span>Projects</span></h2>
+ <p class="intro">Click any project card to view its description.</p>
+ <div class="grid">
+  <div class="card project" onclick="this.classList.toggle('open')">
+   <h3>RFID School Bus Monitoring System</h3>
+   <small>ESP32 | RFID | GPS</small>
+   <p>Click to view details ↓</p>
+   <div class="project-detail">
+    A student safety monitoring concept using RFID and ESP32.
+    RFID card scanning helps record student boarding and dropping
+    information, with GPS-based bus tracking.
+   </div>
+  </div>
+  <div class="card project" onclick="this.classList.toggle('open')">
+   <h3>Heart Rate Monitoring System</h3>
+   <small>Electronics | Sensors</small>
+   <p>Click to view details ↓</p>
+   <div class="project-detail">
+    A sensor-based project designed to monitor heart-rate readings
+    and display the measured information.
+   </div>
+  </div>
+  <div class="card project" onclick="this.classList.toggle('open')">
+   <h3>Obstacle Avoider Robot</h3>
+   <small>Arduino | Sensors</small>
+   <p>Click to view details ↓</p>
+   <div class="project-detail">
+    A robotics project that uses sensors to detect obstacles and
+    change its movement direction.
+   </div>
+  </div>
+  <div class="card project" onclick="this.classList.toggle('open')">
+   <h3>Alcohol Detection System</h3>
+   <small>Sensor | Embedded Systems</small>
+   <p>Click to view details ↓</p>
+   <div class="project-detail">
+    A sensor-based prototype designed to detect alcohol presence
+    and provide an alert.
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="resume" class="page">
+ <div class="tag">MY PROFESSIONAL PROFILE</div>
+ <h2>My <span>Resume</span></h2>
+ <p class="intro">Open or download my resume below.</p>
+ <div class="resume-actions">
+  <a class="btn" href="resume.pdf" target="_blank" rel="noopener">View Resume PDF</a>
+  <a class="btn outline" href="resume.pdf" download>Download Resume</a>
+ </div>
+ <iframe class="resume-frame" src="resume.pdf#toolbar=1"
+ title="V Chandu Resume PDF"></iframe>
+ <p class="info">If the preview does not appear, check that resume.pdf
+ is uploaded in the same folder as index.html.</p>
+</section>
+
+<section id="contact" class="page">
+ <div class="tag">LET'S CONNECT</div>
+ <h2>Contact <span>Me</span></h2>
+ <p class="intro">Feel free to connect with me for professional opportunities.</p>
+ <a class="contact-link" href="mailto:chanduvallepu630@gmail.com">
+  ✉ Email: chanduvallepu630@gmail.com
+ </a>
+ <a class="contact-link" href="https://github.com/chandu122333" target="_blank" rel="noopener">
+  💻 GitHub: github.com/chandu122333
+ </a>
+ <a class="contact-link" href="https://www.linkedin.com/in/v-chandu-75a539246/" target="_blank" rel="noopener">
+  🔗 LinkedIn: V Chandu
+ </a>
+</section>
+
+</main>
 
 <footer>
-  <p>© 2026 V Chandu. All Rights Reserved.</p>
-  <p>Designed and Developed by V Chandu</p>
+ © 2026 V Chandu | Personal Portfolio
 </footer>
 
+<script>
+function showPage(id,button){
+ document.querySelectorAll('.page').forEach(page=>{
+  page.classList.remove('active');
+ });
+ const selected=document.getElementById(id);
+ if(selected) selected.classList.add('active');
+
+ document.querySelectorAll('.nav button').forEach(btn=>{
+  btn.classList.remove('active');
+ });
+ if(button){
+  button.classList.add('active');
+ }else{
+  document.querySelectorAll('.nav button').forEach(btn=>{
+   if(btn.textContent.trim().toLowerCase()===id){
+    btn.classList.add('active');
+   }
+  });
+ }
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
 </body>
 </html>
